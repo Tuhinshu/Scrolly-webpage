@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --surface: #fff7fa;
+  --surface-pink: #ffeaf2;
+  --border-pink: #f8cddc;
+  --accent-pink: #f28ab2;
+  --accent-rose: #e36a99;
+  --foreground: #7a4659;
+  --foreground-muted: #a67285;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html {
+  background-color: #ffffff;
+  color: #7a4659;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #ffffff;
+  color: #7a4659;
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-x: clip;
+}
+
+/* Lenis recommended styles without breaking position: sticky */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+::selection {
+  background-color: #ffd6e5;
+  color: #7a4659;
+}
