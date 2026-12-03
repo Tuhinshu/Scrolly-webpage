@@ -22,51 +22,51 @@ interface FeatureBlock {
 const FEATURES: FeatureBlock[] = [
   {
     step: "01",
-    tag: "Cortical Mapping",
-    title: "Translucent Geometry Without Visual Noise",
+    tag: "Cylinder & Cooling",
+    title: "Air-Cooled Finned Monoblock",
     description:
-      "Every fold and sulcus is reconstructed as a whisper-thin glass membrane, letting light pass cleanly through outer layers to reveal deeper anatomical contours.",
-    metricLabel: "Surface Resolution",
-    metricValue: "1920 × 1080 WebP",
-    frameSrc: "/frames/frame_0012.webp",
-    frameAlt: "Outer translucent cortex suspended in space",
-    cardCaption: "Outer cortical shell · Frame 0012",
+      "Deep horizontal cooling fins surround the cast alloy barrel and crankcase, shedding combustion heat evenly without extra liquid plumbing.",
+    metricLabel: "Architecture",
+    metricValue: "Single Cylinder · 4-Stroke",
+    frameSrc: "/frames/frame_0001.webp",
+    frameAlt: "Assembled single-piston air-cooled engine block",
+    cardCaption: "Assembled monoblock · Frame 0001",
   },
   {
     step: "02",
-    tag: "Pathway Illumination",
-    title: "Synchronized Signals Across Regions",
+    tag: "Top-End Valvetrain",
+    title: "Overhead Cam & Twin Springs",
     description:
-      "As camera depth increases, dormant pathways awaken with delicate luminous pulses—tracing how distributed clusters exchange state in parallel.",
-    metricLabel: "Active Clusters",
-    metricValue: "140 Keyframes",
-    frameSrc: "/frames/frame_0052.webp",
-    frameAlt: "Illuminated neural clusters inside the mid-cortex",
-    cardCaption: "Sub-cortical convergence · Frame 0052",
+      "Precision-ground cam lobes actuate intake and exhaust valves in tight mechanical sync, sealed beneath a ribbed rocker cover.",
+    metricLabel: "Valve Actuation",
+    metricValue: "SOHC · Chain-Driven",
+    frameSrc: "/frames/frame_0020.webp",
+    frameAlt: "Engine cylinder head and camshaft separating from barrel",
+    cardCaption: "Head & camshaft lift · Frame 0020",
   },
   {
     step: "03",
-    tag: "Dendritic Lattice",
-    title: "Organic Branching With Sub-Pixel Clarity",
+    tag: "Combustion Core",
+    title: "Forged Piston & Connecting Rod",
     description:
-      "Scroll-scrubbed interpolation keeps every filament crisp at high DPI, smoothly bridging wide structural overviews to microscopic arborizations.",
-    metricLabel: "Interpolation",
-    metricValue: "GSAP Scrub 0.5s",
-    frameSrc: "/frames/frame_0092.webp",
-    frameAlt: "Close-up of luminous dendritic neural lattice",
-    cardCaption: "Micro-lattice flythrough · Frame 0092",
+      "A lightweight crowned piston translates high-pressure ignition forces straight down the forged connecting rod toward the crankpin.",
+    metricLabel: "Power Stroke",
+    metricValue: "Direct Ignition · Spark",
+    frameSrc: "/frames/frame_0045.webp",
+    frameAlt: "Exploded piston, valves, spark plug, and throttle body",
+    cardCaption: "Piston & ignition core · Frame 0045",
   },
   {
     step: "04",
-    tag: "Synaptic Core",
-    title: "Fluid Motion Tuned to Human Scroll",
+    tag: "Cranktrain & Gearbox",
+    title: "Counterweighted Crank & Helical Gears",
     description:
-      "Lenis momentum and ScrollTrigger ticker synchronization remove jitter completely, turning deep spatial exploration into a tactile, weightless glide.",
-    metricLabel: "Motion Pipeline",
-    metricValue: "Lenis + ScrollTrigger",
+      "Dual timing chains, ball-bearing journals, and stepped transmission gears convert reciprocating strokes into smooth output shaft torque.",
+    metricLabel: "Drivetrain",
+    metricValue: "Helical Multi-Stage",
     frameSrc: "/frames/frame_0132.webp",
-    frameAlt: "Deepest synaptic core with glowing nodes",
-    cardCaption: "Core node focus · Frame 0132",
+    frameAlt: "Full exploded view of crankshaft, timing chain, and gearbox",
+    cardCaption: "Exploded cranktrain · Frame 0132",
   },
 ];
 
@@ -101,23 +101,24 @@ export function SplitScreenShowcase() {
   return (
     <section
       ref={sectionRef}
-      id="architecture"
-      aria-label="Neural Architecture Breakdown"
-      className="relative w-full bg-gradient-to-b from-white via-[#fff8fb] to-white py-24 sm:py-32"
+      id="teardown"
+      aria-label="Single-Piston Engine Teardown"
+      className="relative w-full bg-gradient-to-b from-[#eceef2] via-[#e4e7ec] to-[#eceef2] py-24 sm:py-32"
     >
       <div className="mx-auto max-w-6xl px-6 lg:px-10">
         {/* Section Intro */}
         <div className="mb-16 max-w-2xl lg:mb-24">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#f8cddc] bg-[#fff5f9] px-3.5 py-1 text-[11px] font-medium tracking-[0.2em] text-[#c76489] uppercase">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#f28ab2]" />
-            Anatomy of the Flythrough
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#fdba74] bg-[#fff7ed] px-3.5 py-1 text-[11px] font-medium tracking-[0.2em] text-[#c2410c] uppercase">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#f97316]" />
+            Four-Stroke Mechanical Breakdown
           </span>
-          <h2 className="mt-5 text-3xl font-semibold tracking-tight text-[#7a4659] sm:text-5xl sm:leading-[1.12]">
-            Four layers of depth, revealed in motion.
+          <h2 className="mt-5 text-3xl font-semibold tracking-tight text-[#1f242d] sm:text-5xl sm:leading-[1.12]">
+            Every moving part, separated in space.
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#9e697c] sm:text-lg">
-            Continue scrolling to inspect each structural stage while the visual
-            viewport stays anchored beside the narrative.
+          <p className="mt-4 text-base leading-relaxed text-[#525a66] sm:text-lg">
+            Scroll through each assembly group to inspect how combustion energy
+            becomes rotational torque while the visual card stays anchored beside
+            you.
           </p>
         </div>
 
@@ -136,35 +137,35 @@ export function SplitScreenShowcase() {
                   }}
                   className={`min-h-[46vh] lg:min-h-[62vh] flex flex-col justify-center rounded-3xl border p-8 sm:p-10 transition-all duration-500 ${
                     isActive
-                      ? "border-[#f3a6c2] bg-white shadow-[0_20px_60px_-20px_rgba(242,138,178,0.28)]"
-                      : "border-[#fce4ed] bg-[#fff9fb]/80 opacity-65"
+                      ? "border-[#fb923c] bg-[#f8f9fa] shadow-[0_20px_60px_-20px_rgba(249,115,22,0.22)]"
+                      : "border-[#d1d5db] bg-[#e5e8ed]/80 opacity-65"
                   }`}
                 >
                   <div className="flex items-center justify-between gap-4">
-                    <span className="inline-flex items-center gap-2 rounded-full bg-[#ffeaf2] px-3.5 py-1 font-mono text-xs font-medium text-[#c76489]">
+                    <span className="inline-flex items-center gap-2 rounded-full bg-[#ffedd5] px-3.5 py-1 font-mono text-xs font-medium text-[#c2410c]">
                       {feature.step} · {feature.tag}
                     </span>
                     <span
                       className={`h-2.5 w-2.5 rounded-full transition-colors duration-300 ${
-                        isActive ? "bg-[#ec709b]" : "bg-[#fad4e2]"
+                        isActive ? "bg-[#f97316]" : "bg-[#cbd5e1]"
                       }`}
                     />
                   </div>
 
-                  <h3 className="mt-6 text-2xl font-semibold tracking-tight text-[#7a4659] sm:text-3xl">
+                  <h3 className="mt-6 text-2xl font-semibold tracking-tight text-[#1f242d] sm:text-3xl">
                     {feature.title}
                   </h3>
 
-                  <p className="mt-4 text-base leading-relaxed text-[#9e697c]">
+                  <p className="mt-4 text-base leading-relaxed text-[#525a66]">
                     {feature.description}
                   </p>
 
-                  <div className="mt-8 inline-flex w-fit items-center gap-3 rounded-2xl border border-[#f8cddc] bg-[#fff5f9] px-4 py-2.5">
-                    <span className="text-xs font-medium tracking-wide text-[#b57b90] uppercase">
+                  <div className="mt-8 inline-flex w-fit items-center gap-3 rounded-2xl border border-[#d1d5db] bg-[#eceef2] px-4 py-2.5">
+                    <span className="text-xs font-medium tracking-wide text-[#6b7280] uppercase">
                       {feature.metricLabel}
                     </span>
-                    <span className="h-3.5 w-px bg-[#f6c4d7]" />
-                    <span className="font-mono text-xs font-semibold text-[#c76489]">
+                    <span className="h-3.5 w-px bg-[#cbd5e1]" />
+                    <span className="font-mono text-xs font-semibold text-[#ea580c]">
                       {feature.metricValue}
                     </span>
                   </div>
@@ -175,7 +176,7 @@ export function SplitScreenShowcase() {
 
           {/* Right Column: Sticky Visual Card */}
           <div className="relative">
-            <div className="sticky top-24 h-[70vh] w-full overflow-hidden rounded-[2rem] border border-[#f8cddc] bg-[#fff5f9] shadow-[0_24px_80px_-20px_rgba(242,138,178,0.3)]">
+            <div className="sticky top-24 h-[70vh] w-full overflow-hidden rounded-[2rem] border border-[#cfd4dc] bg-[#202227] shadow-[0_24px_80px_-20px_rgba(31,36,45,0.28)]">
               {/* Crossfading Stacked Visual Layers */}
               {FEATURES.map((feature, index) => {
                 const isActive = activeIndex === index;
@@ -198,42 +199,42 @@ export function SplitScreenShowcase() {
                       className="object-cover"
                     />
 
-                    {/* Soft pastel blush atmospheric veil (no dark shades) */}
+                    {/* Subtle studio grey bottom scrim */}
                     <div
                       aria-hidden="true"
-                      className="absolute inset-0 bg-gradient-to-t from-[#fff5f9]/95 via-[#ffeaf2]/20 to-white/25"
+                      className="absolute inset-0 bg-gradient-to-t from-[#18191c]/85 via-transparent to-transparent"
                     />
 
                     {/* Top chapter pills */}
                     <div className="absolute top-5 left-5 right-5 flex items-center justify-between">
-                      <span className="rounded-full border border-[#f8cddc] bg-white/90 px-3.5 py-1.5 text-xs font-medium text-[#c76489] shadow-sm backdrop-blur-md">
-                        Layer {feature.step}
+                      <span className="rounded-full border border-white/15 bg-[#272a30]/80 px-3.5 py-1.5 text-xs font-medium text-[#fb923c] shadow-sm backdrop-blur-md">
+                        Stage {feature.step}
                       </span>
-                      <div className="flex items-center gap-1.5 rounded-full border border-[#f8cddc] bg-white/90 px-3 py-2 backdrop-blur-md">
+                      <div className="flex items-center gap-1.5 rounded-full border border-white/15 bg-[#272a30]/80 px-3 py-2 backdrop-blur-md">
                         {FEATURES.map((dot, dotIdx) => (
                           <span
                             key={dot.step}
                             className={`h-1.5 rounded-full transition-all duration-300 ${
                               dotIdx === activeIndex
-                                ? "w-5 bg-[#ec709b]"
-                                : "w-1.5 bg-[#f8cddc]"
+                                ? "w-5 bg-[#f97316]"
+                                : "w-1.5 bg-[#71717a]"
                             }`}
                           />
                         ))}
                       </div>
                     </div>
 
-                    {/* Bottom light-pink glassmorphic card caption */}
-                    <div className="absolute bottom-5 left-5 right-5 rounded-2xl border border-[#f8cddc] bg-white/90 p-5 shadow-[0_12px_36px_-12px_rgba(242,138,178,0.3)] backdrop-blur-md">
+                    {/* Bottom grey & orange glassmorphic caption */}
+                    <div className="absolute bottom-5 left-5 right-5 rounded-2xl border border-white/15 bg-[#272a30]/85 p-5 shadow-[0_12px_36px_-12px_rgba(0,0,0,0.45)] backdrop-blur-md">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-[11px] font-semibold tracking-[0.18em] text-[#c76489] uppercase">
+                        <span className="text-[11px] font-semibold tracking-[0.18em] text-[#fb923c] uppercase">
                           {feature.tag}
                         </span>
-                        <span className="font-mono text-[11px] text-[#b57b90]">
+                        <span className="font-mono text-[11px] text-[#a1a1aa]">
                           {feature.cardCaption}
                         </span>
                       </div>
-                      <p className="mt-2 text-lg font-semibold text-[#7a4659]">
+                      <p className="mt-2 text-lg font-semibold text-[#f4f4f5]">
                         {feature.title}
                       </p>
                     </div>

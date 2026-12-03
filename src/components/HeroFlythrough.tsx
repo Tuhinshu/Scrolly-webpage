@@ -6,7 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const TOTAL_FRAMES = 140;
+const TOTAL_FRAMES = 139;
 const READY_THRESHOLD = Math.ceil(TOTAL_FRAMES * 0.2); // 20% = 28 frames
 
 function getFramePath(index: number): string {
@@ -23,24 +23,24 @@ interface HeadlineBlock {
 
 const HEADLINES: HeadlineBlock[] = [
   {
-    eyebrow: "01 · CORTICAL SURFACE",
-    title: "Sculpted in Translucent Light",
+    eyebrow: "01 · ASSEMBLED MONOBLOCK",
+    title: "Single-Piston Precision",
     subtitle:
-      "Scroll to navigate a high-resolution neural topography rendered with spatial clarity and organic depth.",
+      "Scroll to disassemble a four-stroke single-cylinder engine from its finned alloy casing down to the crankshaft core.",
     range: "0% – 25%",
   },
   {
-    eyebrow: "02 · SYNAPTIC CONVERGENCE",
-    title: "Where Signals Become Structure",
+    eyebrow: "02 · VALVETRAIN & TOP END",
+    title: "Camshafts, Valves & Ignition",
     subtitle:
-      "Descend past the outer cortex into luminous pathways firing across interconnected dendritic lattices.",
+      "Watch the cylinder head lift away to expose overhead cam lobes, twin coil springs, throttle body, and spark timing.",
     range: "35% – 60%",
   },
   {
-    eyebrow: "03 · DEEP NETWORK CORE",
-    title: "Precision at Every Node",
+    eyebrow: "03 · RECIPROCATING CORE",
+    title: "Forged Torque in Motion",
     subtitle:
-      "Sub-millimeter glassmorphic fidelity reveals the living geometry powering real-time cognitive synthesis.",
+      "Every piston ring, connecting rod, timing chain, and helical transmission gear suspended in mechanical balance.",
     range: "70% – 95%",
   },
 ];
@@ -295,10 +295,10 @@ export function HeroFlythrough() {
   return (
     <section
       ref={containerRef}
-      aria-label="3D Neural Flythrough Hero"
-      className="relative w-full h-[400vh] bg-white"
+      aria-label="Single-Piston Engine Exploded Teardown"
+      className="relative w-full h-[400vh] bg-[#eceef2]"
     >
-      <div className="sticky top-0 h-screen w-full overflow-hidden bg-[#fff7fa]">
+      <div className="sticky top-0 h-screen w-full overflow-hidden bg-[#1b1d21]">
         {/* Full-viewport scrub canvas */}
         <canvas
           ref={canvasRef}
@@ -306,14 +306,14 @@ export function HeroFlythrough() {
           aria-hidden="true"
         />
 
-        {/* Soft pastel pink atmospheric framing overlay */}
+        {/* Subtle bottom-only gradient scrim for crisp bottom text legibility */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/30 via-transparent to-[#fff7fa]/45"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-[#141518]/85 via-[#141518]/35 to-transparent"
         />
 
-        {/* 3 Centered Headline Blocks (0%-25%, 35%-60%, 70%-95%) */}
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-6">
+        {/* 3 Bottom-Aligned Text Overlays (0%-25%, 35%-60%, 70%-95%) — no center box */}
+        <div className="pointer-events-none absolute inset-x-0 bottom-14 sm:bottom-16 flex items-end justify-center px-6">
           {HEADLINES.map((item, idx) => (
             <div
               key={item.eyebrow}
@@ -321,22 +321,22 @@ export function HeroFlythrough() {
                 headlineRefs.current[idx] = el;
               }}
               style={{ opacity: idx === 0 ? 1 : 0 }}
-              className="absolute max-w-2xl w-full rounded-3xl border border-[#f8cddc]/90 bg-white/85 px-8 py-7 text-center shadow-[0_20px_60px_-15px_rgba(242,138,178,0.28)] backdrop-blur-md sm:px-12 sm:py-9"
+              className="absolute bottom-0 max-w-2xl w-full text-center"
             >
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#f8cddc] bg-[#fff5f9] px-3.5 py-1 text-[11px] font-medium tracking-[0.2em] text-[#c76489] uppercase">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#f28ab2]" />
+              <span className="inline-flex items-center gap-2 font-mono text-[11px] font-semibold tracking-[0.22em] text-[#fb923c] uppercase drop-shadow-[0_1px_8px_rgba(0,0,0,0.65)]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#f97316]" />
                 {item.eyebrow}
               </span>
               {idx === 0 ? (
-                <h1 className="mt-4 text-3xl font-semibold tracking-tight text-[#7a4659] sm:text-5xl sm:leading-[1.12]">
+                <h1 className="mt-2 text-2xl font-semibold tracking-tight text-[#f4f4f5] drop-shadow-[0_2px_14px_rgba(0,0,0,0.6)] sm:text-4xl sm:leading-[1.12]">
                   {item.title}
                 </h1>
               ) : (
-                <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#7a4659] sm:text-5xl sm:leading-[1.12]">
+                <h2 className="mt-2 text-2xl font-semibold tracking-tight text-[#f4f4f5] drop-shadow-[0_2px_14px_rgba(0,0,0,0.6)] sm:text-4xl sm:leading-[1.12]">
                   {item.title}
                 </h2>
               )}
-              <p className="mx-auto mt-3.5 max-w-lg text-sm leading-relaxed text-[#9e697c] sm:text-base">
+              <p className="mx-auto mt-2 max-w-xl text-xs leading-relaxed text-[#d4d4d8] drop-shadow-[0_1px_10px_rgba(0,0,0,0.65)] sm:text-sm">
                 {item.subtitle}
               </p>
             </div>
@@ -344,14 +344,12 @@ export function HeroFlythrough() {
         </div>
 
         {/* Subtle bottom scroll indicator */}
-        <div className="pointer-events-none absolute bottom-7 left-1/2 -translate-x-1/2">
-          <div className="flex items-center gap-2.5 rounded-full border border-[#f8cddc] bg-white/90 px-4 py-1.5 text-xs font-medium tracking-wide text-[#a67285] shadow-sm backdrop-blur-sm">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-[#f28ab2]" />
+        <div className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2">
+          <div className="flex items-center gap-2 text-[11px] font-medium tracking-[0.16em] text-[#a1a1aa] uppercase">
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#f97316]" />
             <span>Scroll to explore</span>
             {loadPercent < 100 && (
-              <span className="font-mono text-[11px] text-[#c76489]">
-                · {loadPercent}%
-              </span>
+              <span className="font-mono text-[#fb923c]">· {loadPercent}%</span>
             )}
           </div>
         </div>
@@ -359,21 +357,21 @@ export function HeroFlythrough() {
         {/* Minimal loading progress bar until first 20% of frames are loaded */}
         <div
           aria-hidden={isReady}
-          className={`absolute inset-0 z-30 flex flex-col items-center justify-center bg-white px-6 transition-opacity duration-500 ${
+          className={`absolute inset-0 z-30 flex flex-col items-center justify-center bg-[#eceef2] px-6 transition-opacity duration-500 ${
             isReady ? "pointer-events-none opacity-0" : "opacity-100"
           }`}
         >
           <div className="w-full max-w-xs text-center">
-            <p className="text-xs font-medium tracking-[0.22em] text-[#c76489] uppercase">
-              Preparing Flythrough
+            <p className="text-xs font-medium tracking-[0.22em] text-[#c2410c] uppercase">
+              Preparing Engine Teardown
             </p>
-            <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-[#ffeaf2]">
+            <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-[#d4d8e0]">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-[#f8b4ce] to-[#ec709b] transition-all duration-150 ease-out"
+                className="h-full rounded-full bg-gradient-to-r from-[#fb923c] to-[#ea580c] transition-all duration-150 ease-out"
                 style={{ width: `${readyPercent}%` }}
               />
             </div>
-            <p className="mt-3 font-mono text-xs text-[#a67285]">
+            <p className="mt-3 font-mono text-xs text-[#525a66]">
               {readyPercent}% · Buffering frames
             </p>
           </div>

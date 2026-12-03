@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# source videos (keep local only, exclude from git)
+Hero.mp4
+Hero_2.mp4
+Hero_2_cropped.mp4
+*.mp4
